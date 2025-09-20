@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Paiso Ka Jungal",
+  title: "ETF",
   description: "A investment traking app By VYStocks",
 };
 
@@ -40,7 +40,7 @@ export default async function RootLayout({
             </header>
             <main className="flex-grow p-4">{children}</main>
             <footer className="bg-gray-800 text-white p-4">
-              <p>&copy; 2025 InvestoTrack</p>
+              <p>&copy; 2025 ETF Shop</p>
             </footer>
           </div>
         </SessionProvider>
