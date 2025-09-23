@@ -39,6 +39,7 @@ export default async function Home() {
 
   return (
     <div className="container mx-auto space-y-4">
+      <BuyForm account={account} />
       <Tabs defaultValue="openposition">
         <TabsList>
           <TabsTrigger value="openposition">Kharida Hua Maal</TabsTrigger>
